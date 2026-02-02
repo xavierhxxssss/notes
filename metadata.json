@@ -1,0 +1,5 @@
+{
+  "name": "Copy of LectureMate AI",
+  "description": "An intelligent lecture companion. Upload PDF slides, take synchronized notes, and use Gemini to generate study guides, quizzes, and verify facts.",
+  "requestFramePermissions": []
+}
